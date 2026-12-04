@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="1592" viewBox="0 0 640 1592" role="img" aria-labelledby="title desc">
 <title id="title">Languages I use</title>
-<desc id="desc">HTML: 226,851 lines; TypeScript: 139,671 lines; Python: 77,802 lines; JavaScript: 49,160 lines; Java: 27,537 lines; CSS: 26,459 lines; GDScript: 17,995 lines; Rust: 8,032 lines; PowerShell: 4,868 lines; C#: 4,239 lines; C++: 2,991 lines; C: 2,228 lines; TeX: 1,215 lines; Shell: 703 lines; Dockerfile: 604 lines; SCSS: 160 lines; Swift: 63 lines; CMake: 60 lines; Mako: 42 lines. Non-empty source lines (comments included). Bar lengths use a shared linear scale.</desc>
+<desc id="desc">HTML: 227,261 lines; TypeScript: 139,671 lines; Python: 80,416 lines; JavaScript: 51,217 lines; Java: 28,387 lines; CSS: 27,360 lines; GDScript: 17,995 lines; Rust: 8,032 lines; PowerShell: 4,868 lines; C#: 4,239 lines; C++: 2,991 lines; C: 2,228 lines; TeX: 1,215 lines; Shell: 830 lines; Dockerfile: 617 lines; SCSS: 160 lines; Swift: 63 lines; CMake: 60 lines; Mako: 42 lines. Non-empty source lines (comments included). Bar lengths use a shared linear scale.</desc>
 <rect x="1" y="1" width="638" height="1590" rx="16" fill="#101826" stroke="#283448"/>
 <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <text x="36" y="52" font-size="25" font-weight="600" fill="#E9EEF7">Source lines</text>
@@ -9,87 +9,87 @@
 <circle cx="42" cy="116" r="4" fill="#FF786A"/>
 <text x="58" y="123" font-size="21" fill="#E9EEF7">HTML</text>
 <rect x="36" y="138" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="138" width="568.000" height="14" rx="4.000" fill="#82ACF4"><title>HTML: 226,851 lines</title></rect>
-<text x="604" y="123" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">226,851</text>
+<rect x="36" y="138" width="568.000" height="14" rx="4.000" fill="#82ACF4"><title>HTML: 227,261 lines</title></rect>
+<text x="604" y="123" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">227,261</text>
 <circle cx="42" cy="194" r="4" fill="#65A9FF"/>
 <text x="58" y="201" font-size="21" fill="#E9EEF7">TypeScript</text>
 <rect x="36" y="216" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="216" width="349.715" height="14" rx="4.000" fill="#82ACF4"><title>TypeScript: 139,671 lines</title></rect>
+<rect x="36" y="216" width="349.084" height="14" rx="4.000" fill="#82ACF4"><title>TypeScript: 139,671 lines</title></rect>
 <text x="604" y="201" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">139,671</text>
 <circle cx="42" cy="272" r="4" fill="#69C99D"/>
 <text x="58" y="279" font-size="21" fill="#E9EEF7">Python</text>
 <rect x="36" y="294" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="294" width="194.804" height="14" rx="4.000" fill="#82ACF4"><title>Python: 77,802 lines</title></rect>
-<text x="604" y="279" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">77,802</text>
+<rect x="36" y="294" width="200.986" height="14" rx="4.000" fill="#82ACF4"><title>Python: 80,416 lines</title></rect>
+<text x="604" y="279" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">80,416</text>
 <circle cx="42" cy="350" r="4" fill="#F4D75E"/>
 <text x="58" y="357" font-size="21" fill="#E9EEF7">JavaScript</text>
 <rect x="36" y="372" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="372" width="123.089" height="14" rx="4.000" fill="#82ACF4"><title>JavaScript: 49,160 lines</title></rect>
-<text x="604" y="357" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">49,160</text>
+<rect x="36" y="372" width="128.008" height="14" rx="4.000" fill="#82ACF4"><title>JavaScript: 51,217 lines</title></rect>
+<text x="604" y="357" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">51,217</text>
 <circle cx="42" cy="428" r="4" fill="#C69B60"/>
 <text x="58" y="435" font-size="21" fill="#E9EEF7">Java</text>
 <rect x="36" y="450" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="450" width="68.948" height="14" rx="4.000" fill="#82ACF4"><title>Java: 27,537 lines</title></rect>
-<text x="604" y="435" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">27,537</text>
+<rect x="36" y="450" width="70.948" height="14" rx="4.000" fill="#82ACF4"><title>Java: 28,387 lines</title></rect>
+<text x="604" y="435" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">28,387</text>
 <circle cx="42" cy="506" r="4" fill="#DE8CDA"/>
 <text x="58" y="513" font-size="21" fill="#E9EEF7">CSS</text>
 <rect x="36" y="528" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="528" width="66.249" height="14" rx="4.000" fill="#82ACF4"><title>CSS: 26,459 lines</title></rect>
-<text x="604" y="513" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">26,459</text>
+<rect x="36" y="528" width="68.382" height="14" rx="4.000" fill="#82ACF4"><title>CSS: 27,360 lines</title></rect>
+<text x="604" y="513" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">27,360</text>
 <circle cx="42" cy="584" r="4" fill="#79B8DB"/>
 <text x="58" y="591" font-size="21" fill="#E9EEF7">GDScript</text>
 <rect x="36" y="606" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="606" width="45.057" height="14" rx="4.000" fill="#82ACF4"><title>GDScript: 17,995 lines</title></rect>
+<rect x="36" y="606" width="44.975" height="14" rx="4.000" fill="#82ACF4"><title>GDScript: 17,995 lines</title></rect>
 <text x="604" y="591" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">17,995</text>
 <circle cx="42" cy="662" r="4" fill="#DBAB8C"/>
 <text x="58" y="669" font-size="21" fill="#E9EEF7">Rust</text>
 <rect x="36" y="684" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="684" width="20.111" height="14" rx="4.000" fill="#82ACF4"><title>Rust: 8,032 lines</title></rect>
+<rect x="36" y="684" width="20.075" height="14" rx="4.000" fill="#82ACF4"><title>Rust: 8,032 lines</title></rect>
 <text x="604" y="669" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">8,032</text>
 <circle cx="42" cy="740" r="4" fill="#B49CFF"/>
 <text x="58" y="747" font-size="21" fill="#E9EEF7">PowerShell</text>
 <rect x="36" y="762" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="762" width="12.189" height="14" rx="4.000" fill="#82ACF4"><title>PowerShell: 4,868 lines</title></rect>
+<rect x="36" y="762" width="12.167" height="14" rx="4.000" fill="#82ACF4"><title>PowerShell: 4,868 lines</title></rect>
 <text x="604" y="747" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">4,868</text>
 <circle cx="42" cy="818" r="4" fill="#C8A2F2"/>
 <text x="58" y="825" font-size="21" fill="#E9EEF7">C#</text>
 <rect x="36" y="840" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="840" width="10.614" height="14" rx="4.000" fill="#82ACF4"><title>C#: 4,239 lines</title></rect>
+<rect x="36" y="840" width="10.595" height="14" rx="4.000" fill="#82ACF4"><title>C#: 4,239 lines</title></rect>
 <text x="604" y="825" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">4,239</text>
 <circle cx="42" cy="896" r="4" fill="#F19BC1"/>
 <text x="58" y="903" font-size="21" fill="#E9EEF7">C++</text>
 <rect x="36" y="918" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="918" width="7.489" height="14" rx="3.745" fill="#82ACF4"><title>C++: 2,991 lines</title></rect>
+<rect x="36" y="918" width="7.475" height="14" rx="3.738" fill="#82ACF4"><title>C++: 2,991 lines</title></rect>
 <text x="604" y="903" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">2,991</text>
 <circle cx="42" cy="974" r="4" fill="#CBD5E1"/>
 <text x="58" y="981" font-size="21" fill="#E9EEF7">C</text>
 <rect x="36" y="996" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="996" width="5.579" height="14" rx="2.789" fill="#82ACF4"><title>C: 2,228 lines</title></rect>
+<rect x="36" y="996" width="5.569" height="14" rx="2.784" fill="#82ACF4"><title>C: 2,228 lines</title></rect>
 <text x="604" y="981" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">2,228</text>
 <circle cx="42" cy="1052" r="4" fill="#92BD7E"/>
 <text x="58" y="1059" font-size="21" fill="#E9EEF7">TeX</text>
 <rect x="36" y="1074" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="1074" width="3.042" height="14" rx="1.521" fill="#82ACF4"><title>TeX: 1,215 lines</title></rect>
+<rect x="36" y="1074" width="3.037" height="14" rx="1.518" fill="#82ACF4"><title>TeX: 1,215 lines</title></rect>
 <text x="604" y="1059" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">1,215</text>
 <circle cx="42" cy="1130" r="4" fill="#B5CD78"/>
 <text x="58" y="1137" font-size="21" fill="#E9EEF7">Shell</text>
 <rect x="36" y="1152" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="1152" width="1.760" height="14" rx="0.880" fill="#82ACF4"><title>Shell: 703 lines</title></rect>
-<text x="604" y="1137" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">703</text>
+<rect x="36" y="1152" width="2.074" height="14" rx="1.037" fill="#82ACF4"><title>Shell: 830 lines</title></rect>
+<text x="604" y="1137" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">830</text>
 <circle cx="42" cy="1208" r="4" fill="#65D4CE"/>
 <text x="58" y="1215" font-size="21" fill="#E9EEF7">Dockerfile</text>
 <rect x="36" y="1230" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="1230" width="1.512" height="14" rx="0.756" fill="#82ACF4"><title>Dockerfile: 604 lines</title></rect>
-<text x="604" y="1215" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">604</text>
+<rect x="36" y="1230" width="1.542" height="14" rx="0.771" fill="#82ACF4"><title>Dockerfile: 617 lines</title></rect>
+<text x="604" y="1215" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">617</text>
 <circle cx="42" cy="1286" r="4" fill="#CF8EC4"/>
 <text x="58" y="1293" font-size="21" fill="#E9EEF7">SCSS</text>
 <rect x="36" y="1308" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="1308" width="0.401" height="14" rx="0.200" fill="#82ACF4"><title>SCSS: 160 lines</title></rect>
+<rect x="36" y="1308" width="0.400" height="14" rx="0.200" fill="#82ACF4"><title>SCSS: 160 lines</title></rect>
 <text x="604" y="1293" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">160</text>
 <circle cx="42" cy="1364" r="4" fill="#F5A374"/>
 <text x="58" y="1371" font-size="21" fill="#E9EEF7">Swift</text>
 <rect x="36" y="1386" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="1386" width="0.158" height="14" rx="0.079" fill="#82ACF4"><title>Swift: 63 lines</title></rect>
+<rect x="36" y="1386" width="0.157" height="14" rx="0.079" fill="#82ACF4"><title>Swift: 63 lines</title></rect>
 <text x="604" y="1371" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">63</text>
 <circle cx="42" cy="1442" r="4" fill="#8AB0FF"/>
 <text x="58" y="1449" font-size="21" fill="#E9EEF7">CMake</text>
@@ -99,7 +99,7 @@
 <circle cx="42" cy="1520" r="4" fill="#BC9F84"/>
 <text x="58" y="1527" font-size="21" fill="#E9EEF7">Mako</text>
 <rect x="36" y="1542" width="568" height="14" rx="4" fill="#202D41"/>
-<rect x="36" y="1542" width="0.105" height="14" rx="0.053" fill="#82ACF4"><title>Mako: 42 lines</title></rect>
+<rect x="36" y="1542" width="0.105" height="14" rx="0.052" fill="#82ACF4"><title>Mako: 42 lines</title></rect>
 <text x="604" y="1527" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">42</text>
 </g>
 </svg>
