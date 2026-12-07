@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "user": "salehghotbani",
-  "retrieved_at": "2026-12-05T07:57:27+00:00",
+  "retrieved_at": "2026-12-07T08:24:16+00:00",
   "metric": "Non-empty source lines (comments included)",
   "scope": "Owned repositories; public forks and profile repository excluded",
   "visibility": "public_and_authorized_private",
@@ -11,20 +11,20 @@
     "C#": 4239,
     "C++": 2991,
     "CMake": 60,
-    "CSS": 27915,
-    "Dockerfile": 649,
+    "CSS": 28332,
+    "Dockerfile": 647,
     "GDScript": 18204,
     "HTML": 230752,
     "Java": 29271,
     "JavaScript": 51631,
     "Mako": 58,
     "PowerShell": 4868,
-    "Python": 82262,
+    "Python": 83736,
     "Rust": 8032,
     "SCSS": 160,
     "Shell": 834,
     "Swift": 63,
     "TeX": 1215,
-    "TypeScript": 140753
+    "TypeScript": 143168
   }
 }
