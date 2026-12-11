@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1136" viewBox="0 0 1100 1136" role="img" aria-labelledby="title desc">
 <title id="title">Languages I use</title>
-<desc id="desc">HTML: 231,810 lines; TypeScript: 143,330 lines; Python: 84,427 lines; JavaScript: 52,245 lines; Java: 29,570 lines; CSS: 28,456 lines; GDScript: 18,204 lines; Rust: 8,032 lines; PowerShell: 4,888 lines; C#: 4,239 lines; C++: 2,991 lines; C: 2,228 lines; TeX: 1,215 lines; Shell: 838 lines; Dockerfile: 678 lines; SCSS: 160 lines; Mako: 74 lines; Swift: 63 lines; CMake: 60 lines. Non-empty source lines (comments included). Bar lengths use a shared linear scale.</desc>
+<desc id="desc">HTML: 231,810 lines; TypeScript: 143,330 lines; Python: 84,650 lines; JavaScript: 52,205 lines; Java: 29,788 lines; CSS: 28,456 lines; GDScript: 19,941 lines; Rust: 8,032 lines; PowerShell: 5,083 lines; C#: 4,239 lines; C++: 2,991 lines; C: 2,228 lines; TeX: 1,307 lines; Shell: 838 lines; Dockerfile: 678 lines; SCSS: 160 lines; Mako: 74 lines; Swift: 63 lines; CMake: 60 lines. Non-empty source lines (comments included). Bar lengths use a shared linear scale.</desc>
 <rect x="1" y="1" width="1098" height="1134" rx="16" fill="#101826" stroke="#283448"/>
 <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <text x="36" y="52" font-size="25" font-weight="600" fill="#E9EEF7">Source lines</text>
@@ -19,18 +19,18 @@
 <circle cx="42" cy="224" r="4" fill="#69C99D"/>
 <text x="58" y="231" font-size="21" fill="#E9EEF7">Python</text>
 <rect x="290" y="216" width="570" height="14" rx="4" fill="#202D41"/>
-<rect x="290" y="216" width="207.598" height="14" rx="4.000" fill="#82ACF4"><title>Python: 84,427 lines</title></rect>
-<text x="1064" y="231" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">84,427</text>
+<rect x="290" y="216" width="208.147" height="14" rx="4.000" fill="#82ACF4"><title>Python: 84,650 lines</title></rect>
+<text x="1064" y="231" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">84,650</text>
 <circle cx="42" cy="278" r="4" fill="#F4D75E"/>
 <text x="58" y="285" font-size="21" fill="#E9EEF7">JavaScript</text>
 <rect x="290" y="270" width="570" height="14" rx="4" fill="#202D41"/>
-<rect x="290" y="270" width="128.466" height="14" rx="4.000" fill="#82ACF4"><title>JavaScript: 52,245 lines</title></rect>
-<text x="1064" y="285" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">52,245</text>
+<rect x="290" y="270" width="128.367" height="14" rx="4.000" fill="#82ACF4"><title>JavaScript: 52,205 lines</title></rect>
+<text x="1064" y="285" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">52,205</text>
 <circle cx="42" cy="332" r="4" fill="#C69B60"/>
 <text x="58" y="339" font-size="21" fill="#E9EEF7">Java</text>
 <rect x="290" y="324" width="570" height="14" rx="4" fill="#202D41"/>
-<rect x="290" y="324" width="72.710" height="14" rx="4.000" fill="#82ACF4"><title>Java: 29,570 lines</title></rect>
-<text x="1064" y="339" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">29,570</text>
+<rect x="290" y="324" width="73.246" height="14" rx="4.000" fill="#82ACF4"><title>Java: 29,788 lines</title></rect>
+<text x="1064" y="339" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">29,788</text>
 <circle cx="42" cy="386" r="4" fill="#DE8CDA"/>
 <text x="58" y="393" font-size="21" fill="#E9EEF7">CSS</text>
 <rect x="290" y="378" width="570" height="14" rx="4" fill="#202D41"/>
@@ -39,8 +39,8 @@
 <circle cx="42" cy="440" r="4" fill="#79B8DB"/>
 <text x="58" y="447" font-size="21" fill="#E9EEF7">GDScript</text>
 <rect x="290" y="432" width="570" height="14" rx="4" fill="#202D41"/>
-<rect x="290" y="432" width="44.762" height="14" rx="4.000" fill="#82ACF4"><title>GDScript: 18,204 lines</title></rect>
-<text x="1064" y="447" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">18,204</text>
+<rect x="290" y="432" width="49.033" height="14" rx="4.000" fill="#82ACF4"><title>GDScript: 19,941 lines</title></rect>
+<text x="1064" y="447" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">19,941</text>
 <circle cx="42" cy="494" r="4" fill="#DBAB8C"/>
 <text x="58" y="501" font-size="21" fill="#E9EEF7">Rust</text>
 <rect x="290" y="486" width="570" height="14" rx="4" fill="#202D41"/>
@@ -49,8 +49,8 @@
 <circle cx="42" cy="548" r="4" fill="#B49CFF"/>
 <text x="58" y="555" font-size="21" fill="#E9EEF7">PowerShell</text>
 <rect x="290" y="540" width="570" height="14" rx="4" fill="#202D41"/>
-<rect x="290" y="540" width="12.019" height="14" rx="4.000" fill="#82ACF4"><title>PowerShell: 4,888 lines</title></rect>
-<text x="1064" y="555" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">4,888</text>
+<rect x="290" y="540" width="12.499" height="14" rx="4.000" fill="#82ACF4"><title>PowerShell: 5,083 lines</title></rect>
+<text x="1064" y="555" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">5,083</text>
 <circle cx="42" cy="602" r="4" fill="#C8A2F2"/>
 <text x="58" y="609" font-size="21" fill="#E9EEF7">C#</text>
 <rect x="290" y="594" width="570" height="14" rx="4" fill="#202D41"/>
@@ -69,8 +69,8 @@
 <circle cx="42" cy="764" r="4" fill="#92BD7E"/>
 <text x="58" y="771" font-size="21" fill="#E9EEF7">TeX</text>
 <rect x="290" y="756" width="570" height="14" rx="4" fill="#202D41"/>
-<rect x="290" y="756" width="2.988" height="14" rx="1.494" fill="#82ACF4"><title>TeX: 1,215 lines</title></rect>
-<text x="1064" y="771" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">1,215</text>
+<rect x="290" y="756" width="3.214" height="14" rx="1.607" fill="#82ACF4"><title>TeX: 1,307 lines</title></rect>
+<text x="1064" y="771" text-anchor="end" font-size="22" font-weight="600" fill="#E9EEF7" style="font-variant-numeric:tabular-nums">1,307</text>
 <circle cx="42" cy="818" r="4" fill="#B5CD78"/>
 <text x="58" y="825" font-size="21" fill="#E9EEF7">Shell</text>
 <rect x="290" y="810" width="570" height="14" rx="4" fill="#202D41"/>
