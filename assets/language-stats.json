@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "user": "salehghotbani",
-  "retrieved_at": "2026-12-11T15:17:02+00:00",
+  "retrieved_at": "2026-12-12T14:54:36+00:00",
   "metric": "Non-empty source lines (comments included)",
   "scope": "Owned repositories; public forks and profile repository excluded",
   "visibility": "public_and_authorized_private",
-  "repository_count": 57,
+  "repository_count": 58,
   "languages": {
     "C": 2228,
     "C#": 4239,
@@ -19,7 +19,7 @@
     "JavaScript": 52205,
     "Mako": 74,
     "PowerShell": 5083,
-    "Python": 84650,
+    "Python": 84663,
     "Rust": 8032,
     "SCSS": 160,
     "Shell": 838,
