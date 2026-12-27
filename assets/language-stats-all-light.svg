@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1190" viewBox="0 0 1100 1190" role="img" aria-labelledby="title desc">
 <title id="title">Languages I use</title>
-<desc id="desc">HTML: 231,949 lines; TypeScript: 143,331 lines; Python: 97,602 lines; JavaScript: 53,470 lines; Java: 33,315 lines; CSS: 28,795 lines; Kotlin: 24,053 lines; GDScript: 19,941 lines; Rust: 8,032 lines; PowerShell: 5,749 lines; C#: 4,239 lines; C++: 3,110 lines; C: 2,228 lines; TeX: 1,307 lines; Shell: 838 lines; Dockerfile: 678 lines; SCSS: 160 lines; Mako: 74 lines; Swift: 63 lines; CMake: 60 lines. Non-empty source lines (comments included). Bar lengths use a shared linear scale.</desc>
+<desc id="desc">HTML: 231,949 lines; TypeScript: 143,331 lines; Python: 97,602 lines; JavaScript: 53,470 lines; Java: 33,315 lines; CSS: 28,795 lines; Kotlin: 25,554 lines; GDScript: 19,941 lines; Rust: 8,032 lines; PowerShell: 5,749 lines; C#: 4,239 lines; C++: 3,110 lines; C: 2,228 lines; TeX: 1,307 lines; Shell: 838 lines; Dockerfile: 678 lines; SCSS: 160 lines; Mako: 74 lines; Swift: 63 lines; CMake: 60 lines. Non-empty source lines (comments included). Bar lengths use a shared linear scale.</desc>
 <rect x="1" y="1" width="1098" height="1188" rx="16" fill="#F6F8FC" stroke="#DFE5EE"/>
 <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <text x="36" y="52" font-size="25" font-weight="600" fill="#1C2C44">Source lines</text>
@@ -39,8 +39,8 @@
 <circle cx="42" cy="440" r="4" fill="#C78DE2"/>
 <text x="58" y="447" font-size="21" fill="#1C2C44">Kotlin</text>
 <rect x="290" y="432" width="570" height="14" rx="4" fill="#E4EAF3"/>
-<rect x="290" y="432" width="59.109" height="14" rx="4.000" fill="#365F9F"><title>Kotlin: 24,053 lines</title></rect>
-<text x="1064" y="447" text-anchor="end" font-size="22" font-weight="600" fill="#1C2C44" style="font-variant-numeric:tabular-nums">24,053</text>
+<rect x="290" y="432" width="62.797" height="14" rx="4.000" fill="#365F9F"><title>Kotlin: 25,554 lines</title></rect>
+<text x="1064" y="447" text-anchor="end" font-size="22" font-weight="600" fill="#1C2C44" style="font-variant-numeric:tabular-nums">25,554</text>
 <circle cx="42" cy="494" r="4" fill="#79B8DB"/>
 <text x="58" y="501" font-size="21" fill="#1C2C44">GDScript</text>
 <rect x="290" y="486" width="570" height="14" rx="4" fill="#E4EAF3"/>
