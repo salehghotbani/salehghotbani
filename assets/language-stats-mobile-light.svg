@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="734" viewBox="0 0 640 734" role="img" aria-labelledby="title desc">
 <title id="title">Languages I use</title>
-<desc id="desc">HTML: 231,949 lines; TypeScript: 143,331 lines; Python: 97,664 lines; JavaScript: 53,470 lines; Kotlin: 34,093 lines; Java: 33,356 lines; CSS: 28,795 lines; GDScript: 19,941 lines. Non-empty source lines (comments included). Bar lengths use a shared linear scale.</desc>
+<desc id="desc">HTML: 231,949 lines; TypeScript: 143,331 lines; Python: 97,705 lines; JavaScript: 53,475 lines; Kotlin: 34,093 lines; Java: 33,356 lines; CSS: 28,795 lines; GDScript: 19,941 lines. Non-empty source lines (comments included). Bar lengths use a shared linear scale.</desc>
 <rect x="1" y="1" width="638" height="732" rx="16" fill="#F6F8FC" stroke="#DFE5EE"/>
 <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <text x="36" y="52" font-size="25" font-weight="600" fill="#1C2C44">Source lines</text>
@@ -19,13 +19,13 @@
 <circle cx="42" cy="272" r="4" fill="#69C99D"/>
 <text x="58" y="279" font-size="21" fill="#1C2C44">Python</text>
 <rect x="36" y="294" width="568" height="14" rx="4" fill="#E4EAF3"/>
-<rect x="36" y="294" width="239.161" height="14" rx="4.000" fill="#365F9F"><title>Python: 97,664 lines</title></rect>
-<text x="604" y="279" text-anchor="end" font-size="22" font-weight="600" fill="#1C2C44" style="font-variant-numeric:tabular-nums">97,664</text>
+<rect x="36" y="294" width="239.261" height="14" rx="4.000" fill="#365F9F"><title>Python: 97,705 lines</title></rect>
+<text x="604" y="279" text-anchor="end" font-size="22" font-weight="600" fill="#1C2C44" style="font-variant-numeric:tabular-nums">97,705</text>
 <circle cx="42" cy="350" r="4" fill="#F4D75E"/>
 <text x="58" y="357" font-size="21" fill="#1C2C44">JavaScript</text>
 <rect x="36" y="372" width="568" height="14" rx="4" fill="#E4EAF3"/>
-<rect x="36" y="372" width="130.938" height="14" rx="4.000" fill="#365F9F"><title>JavaScript: 53,470 lines</title></rect>
-<text x="604" y="357" text-anchor="end" font-size="22" font-weight="600" fill="#1C2C44" style="font-variant-numeric:tabular-nums">53,470</text>
+<rect x="36" y="372" width="130.950" height="14" rx="4.000" fill="#365F9F"><title>JavaScript: 53,475 lines</title></rect>
+<text x="604" y="357" text-anchor="end" font-size="22" font-weight="600" fill="#1C2C44" style="font-variant-numeric:tabular-nums">53,475</text>
 <circle cx="42" cy="428" r="4" fill="#C78DE2"/>
 <text x="58" y="435" font-size="21" fill="#1C2C44">Kotlin</text>
 <rect x="36" y="450" width="568" height="14" rx="4" fill="#E4EAF3"/>
